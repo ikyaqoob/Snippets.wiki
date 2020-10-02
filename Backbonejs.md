@@ -11,3 +11,23 @@ Frameworks need configuration
 Backbone is Library => prebuilt functions
 B is highly customizable
 Breaking code in to modules 
+Data Modelling => DB dev storing data in to the DB
+
+
+//Name Spacing 
+Var app = app || {} ;
+
+app.SingleDataModel = Backbone.Model.extend({
+});
+
+app.SingleDataModel = Backbone.Model.extend({
+defaults:{
+defvar1:"default value",
+defvar2 :3,
+}
+
+
+)};
+
+
+
