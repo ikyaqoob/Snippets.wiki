@@ -19,15 +19,17 @@ Var app = app || {} ;
 
 app.SingleDataModel = Backbone.Model.extend({
 });
-
+// default properties of the object 
 app.SingleDataModel = Backbone.Model.extend({
 defaults:{
 defvar1:"default value",
 defvar2 :3,
 }
-
-
 )};
+
+var instanceOfSingleDataModel = new app.SingleDataModel({objkey:objvalue anotherobjkey:anotherobjvalue});
+//to get the object of properties as JSON
+instanceofSingleDataModel.toJSON();
 
 
 
